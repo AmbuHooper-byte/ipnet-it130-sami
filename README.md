@@ -3,15 +3,13 @@
 
 ## Présentation
 
-Ce projet est réalisé dans le cadre du cours IT 130 :
-Introduction aux Technologies Web.
+Ce projet est réalisé dans le cadre du cours IT 130 : Introduction aux Technologies Web.
 
 ## Pages du site
 
 - index.html : page d'accueil.
-- blog.html : page contenant mes articles.
-- contact.html : page de contact avec formulaire HTML5,
-  tableaux, vidéo et audio.
+- Blog.html : page contenant mes articles.
+- contact.html : page de contact avec formulaire HTML5, tableaux, vidéo et audio.
 
 ## Technologies utilisées
 
@@ -22,4 +20,8 @@ Introduction aux Technologies Web.
 
 ## Auteur
 
-Créé par : [Votre Nom]
+Créé par : DJEDJEI
+
+## Dépôt GitHub
+
+ipnet-it130-sami
